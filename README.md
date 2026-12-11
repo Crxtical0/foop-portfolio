@@ -50,7 +50,6 @@ Although I never particularly struggled with any of the programs, it took some t
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basics of coding and the fundamentals of Java, such as variables, input, data types, operators, formatting, and printing.
