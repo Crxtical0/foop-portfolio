@@ -55,21 +55,21 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned the basics of coding and the fundamentals of Java, such as variables, input, data types, operators, formatting, and printing.
 - **What was hard, and what helped:** Understanding printf and formatting was hard at first, as it was different from string concatenation as a way to print my variables. The **Samal Day Trip Budget (Hard)** program helped me understand formatting as the program was format heavy. I had to use printf for all the outputs and had to add spaces depending if it was left or right aligned.
-- **My best program here:** [Samal-Day-Trip-Budget(Hard)](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))
+- **My best program here:** [Samal Day Trip Budget(Hard)](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))
 ### Topic 2: Control Structures
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](02-Control-Structures)
+- **What I learned:** I learned how conditionals (if, if-else, else, and switch) and looping (for, while, do-while) work to make my programs more efficient and meaningful. I realized that these are essential for any future program.
+- **What was hard, and what helped:** Understanding switch cases and when to use them over conventional if statements was difficult at first. The **Canteen Meal Order** program taught me when to use switch cases and how in some cases it's better than if statements, depending on a program's needs.
+- **My best program here:** [Canteen Meal Order](https://github.com/Crxtical0/foop-portfolio/blob/main/foop-portfolio/02-Control-Structures/Nested%20Loops%2C%20break%20and%20continue/Condo%20Unit%20Numbers/Ang.java)
 
 ### Topic 3: Methods and Arrays
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](03-Methods-and-Arrays)
+- **What I learned:** I learned how to use methods to simplify my code, divide it into blocks, and make it reusable for other parts of the program. Understanding arrays taught me how to store values through lists, which is useful for cases when you need the value for future reference without creating another variable for it.
+- **What was hard, and what helped:** Understanding how arrays work and how they reference values was slightly tricky at first. The **Hands-On Activity**, although simple, taught me how indexing works and how loops can be combined with arrays to store and reuse information.
+- **My best program here:** [Grade Classification](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/03-Methods-and-Array/Hands-On%20Activity)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](04-Classes-and-Objects)
+- **What I learned:** Classes taught me that programs aren't usually all coded in one file and are usually divided into classes. Classes act as blueprints, and objects are created to bring a class to life. Using constructors, getters and setters, and methods helped with future programs, such as our FOOP Performance Task 1.
+- **What was hard, and what helped:** Understanding why objects are needed was confusing starting out. Doing the **School Coop Item** helped me understand how an object can bring classes to life in the main program and how constructors help achieve that.
+- **My best program here:** [School Coop Item](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/04-Classes-and-Objects/School%20Coop%20Item)
 
 ### Topic 5: Inheritance
 - **What I learned:** ...
