@@ -28,10 +28,10 @@ Hi! I'm **Zack**. I am a passionate and hard-working student planning to take BS
 | Folder | Hurtado tile | What's inside |
 |---|---|---|
 | [01-Java-Basics](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/01-Java-Basics) | Topic 1 | Variables, operators, print format, user input, WW1 and ST1 programs |
-| [02-Control-Structures](02-Control-Structures) | Topic 2 | If-else, switch, loops, nested loops, WW2 and PT1 |
-| [03-Methods-and-Arrays](03-Methods-and-Arrays) | Topic 3 | Methods and one-dimensional arrays |
-| [04-Classes-and-Objects](04-Classes-and-Objects) | Topic 4 | Classes, objects, constructors, encapsulation |
-| [05-Inheritance](05-Inheritance) | Topic 5 | Extends, super, overriding |
+| [02-Control-Structures](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/02-Control-Structures) | Topic 2 | If-else, switch, loops, nested loops, WW2 and PT1 |
+| [03-Methods-and-Arrays](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/03-Methods-and-Array) | Topic 3 | Methods and one-dimensional arrays |
+| [04-Classes-and-Objects](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/04-Classes-and-Objects) | Topic 4 | Classes, objects, constructors, encapsulation |
+| [05-Inheritance](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/05-Inheritance) | Topic 5 | Extends, super, overriding |
 
 ---
 
