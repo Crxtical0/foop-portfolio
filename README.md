@@ -42,10 +42,9 @@ Before this strand, I thought programming was memorizing complicated syntax and 
 Now, programming for me is a way to problem solve and practice your critical thinking through solving real-world problems and creating meaningful projects through code. I realized that coding is just like any other subject, it can be learned, practiced, and perfected.
 
 ### The program I'm proudest of
-The [School-Coop-Item-(Inheritance)](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/05-Inheritance/School%20Coop%20Item%20(Inheritance))
-
+The [School-Coop-Item-(Inheritance)](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/05-Inheritance/School%20Coop%20Item%20(Inheritance)) is the one I'm proudest of because it taught me how to effectively use **inheritance and polymorphism**, essential topics for Object-Oriented-Programming. These were topics I had no prior experience with, which is why I struggled at the start. Through the given learning materials and instructions, I learned how to effectively use supers, extends, and overriding to accomplish my desired output.
 ### The program that almost made me give up
-...
+Although I never particularly struggled with any of the programs, it took some time to figure out how the [Samal-Day-Trip-Budget(Hard)](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)) worked as it required using spaces to equal out the left/right alignment of the output. I had got the right output and program, it just wasn't formatted correctly based on the given output, which is why I had a hard time. After reading the given learning materials, I was able to finish the program and understand how modifiers such as %-12s or %4d worked in printf.
 
 ---
 
@@ -54,9 +53,9 @@ The [School-Coop-Item-(Inheritance)](https://github.com/Crxtical0/foop-portfolio
 Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](01-Java-Basics)
+- **What I learned:** I learned the basics of coding and the fundamentals of Java, such as variables, input, data types, operators, formatting, and printing.
+- **What was hard, and what helped:** Understanding printf and formatting was hard at first, as it was different from string concatenation as a way to print my variables. The **Samal Day Trip Budget (Hard)** program helped me understand formatting as the program was format heavy. I had to use printf for all the outputs and had to add spaces depending if it was left or right aligned.
+- **My best program here:** [https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)](01-Java-Basics)
 
 ### Topic 2: Control Structures
 - **What I learned:** ...
