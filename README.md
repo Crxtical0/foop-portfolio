@@ -1,6 +1,6 @@
-# [Your Full Name]: FOOP Portfolio
+# Zack Ethan Ang: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
+A Grade-12 Pre-CS student aspiring to be a future developer and loves coding.
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **Zack**. I am a passionate and hard-working student planning to take BS Computer Science as my future major. I am interested in problem solving and fields specializing in Machine Learning and Full-stack Development. 
 
 ---
 
