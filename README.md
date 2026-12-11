@@ -59,12 +59,12 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 2: Control Structures
 - **What I learned:** I learned how conditionals (if, if-else, else, and switch) and looping (for, while, do-while) work to make my programs more efficient and meaningful. I realized that these are essential for any future program.
 - **What was hard, and what helped:** Understanding switch cases and when to use them over conventional if statements was difficult at first. The **Canteen Meal Order** program taught me when to use switch cases and how, in some cases, it's better than if statements, depending on a program's needs.
-- **My best program here:** [Canteen Meal Order](https://github.com/Crxtical0/foop-portfolio/blob/main/foop-portfolio/02-Control-Structures/Nested%20Loops%2C%20break%20and%20continue/Condo%20Unit%20Numbers/Ang.java)
+- **My best program here:** [Canteen Meal Order](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/02-Control-Structures/Control%20Structures%20Proper/Canteen%20Meal%20Order)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned how to use methods to simplify my code, divide it into blocks, and make it reusable for other parts of the program. Understanding arrays taught me how to store values in lists, which is useful for cases when you need the value for future reference without creating another variable for it.
 - **What was hard, and what helped:** Understanding how arrays work and how they reference values was slightly tricky at first. The **Hands-On Activity**, although simple, taught me how indexing works and how loops can be combined with arrays to store and reuse information.
-- **My best program here:** [Grade Classification](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/03-Methods-and-Array/Hands-On%20Activity)
+- **My best program here:** [Grade Classification](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/03-Methods-and-Array/Grade%20Classificiation)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** Classes taught me that programs aren't usually all coded in one file and are usually divided into classes. Classes act as blueprints, and objects are created to bring a class to life. Using constructors, getters and setters, and methods helped with future programs, such as our FOOP Performance Task 1.
