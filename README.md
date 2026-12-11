@@ -38,11 +38,11 @@ Hi! I'm **Zack**. I am a passionate and hard-working student planning to take BS
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
-Now, programming for me is ...
+Before this strand, I thought programming was memorizing complicated syntax and was too complicated for me to comprehend.
+Now, programming for me is a way to problem solve and practice your critical thinking through solving real-world problems and creating meaningful projects through code. I realized that coding is just like any other subject, it can be learned, practiced, and perfected.
 
 ### The program I'm proudest of
-...
+The [School-Coop-Item-(Inheritance)](https://github.com/Crxtical0/foop-portfolio/tree/main/foop-portfolio/05-Inheritance/School%20Coop%20Item%20(Inheritance))
 
 ### The program that almost made me give up
 ...
